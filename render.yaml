@@ -1,0 +1,20 @@
+# Render "Blueprint": lets you create the web service from the GitHub repo with one click.
+services:
+  - type: web
+    name: smart-family-health
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: JWT_SECRET
+        generateValue: true
+      - key: APP_TZ
+        value: Africa/Cairo
+      - key: TURSO_DATABASE_URL
+        sync: false        # you paste this in the Render dashboard
+      - key: TURSO_AUTH_TOKEN
+        sync: false

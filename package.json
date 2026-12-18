@@ -1,0 +1,25 @@
+{
+  "name": "smart-family-health",
+  "version": "1.0.0",
+  "description": "Smart Family Health Monitoring & Continuous Care Platform (CSE251 bonus implementation)",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed.js --reset",
+    "test": "node tests/smoke.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "bcryptjs": "^3.0.3",
+    "chart.js": "^4.4.1",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
